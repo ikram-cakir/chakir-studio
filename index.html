@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chakir Studio — Independent Mobile Game Development</title>
-  <meta name="description" content="Chakir Studio — Crafting minimalist, engaging mobile game experiences." />
+  <title>Chakir Studio — Independent Software &amp; Mobile Development</title>
+  <meta name="description" content="Chakir Studio — Crafting minimalist, reliable mobile applications, games, and digital tools." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -65,7 +65,7 @@
       text-decoration: none;
     }
 
-    code, .mono {
+    .mono {
       font-family: 'JetBrains Mono', monospace;
     }
 
@@ -195,7 +195,7 @@
 
     /* Hero */
     .hero-content {
-      max-width: 660px;
+      max-width: 680px;
     }
 
     .badge {
@@ -293,6 +293,12 @@
       gap: 24px;
     }
 
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -381,18 +387,24 @@
       text-decoration: underline;
     }
 
-    /* Philosophy Layout */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 32px;
-    }
-
+    /* Focus / Capabilities */
     .pillar-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 20px;
+      padding: 22px;
+    }
+
+    .pillar-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
     }
 
     .pillar-card h3 {
@@ -406,7 +418,7 @@
       color: var(--text-muted);
     }
 
-    /* Legal & AdMob */
+    /* Legal */
     .legal-card h3 {
       font-size: 1rem;
       margin-bottom: 12px;
@@ -420,54 +432,6 @@
     .legal-card p:last-child {
       margin-bottom: 0;
       color: var(--text-subtle);
-    }
-
-    .admob-box {
-      margin-top: 24px;
-    }
-
-    .admob-form {
-      display: flex;
-      gap: 12px;
-      margin-top: 16px;
-    }
-
-    .admob-input {
-      flex: 1;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 9px 14px;
-      border-radius: 8px;
-      font-size: 0.8125rem;
-      outline: none;
-    }
-
-    .admob-input:focus {
-      border-color: var(--accent);
-    }
-
-    .copy-btn {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-size: 0.8125rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: border-color 0.2s ease;
-    }
-
-    .copy-btn:hover {
-      border-color: var(--accent);
-    }
-
-    .ads-preview {
-      margin-top: 12px;
-      font-size: 0.75rem;
-      color: var(--text-subtle);
-      word-break: break-all;
     }
 
     /* Footer */
@@ -500,11 +464,8 @@
       .nav-links {
         display: none;
       }
-      .grid-2, .about-grid {
+      .grid-2, .grid-3 {
         grid-template-columns: 1fr;
-      }
-      .admob-form {
-        flex-direction: column;
       }
     }
   </style>
@@ -529,8 +490,8 @@
       <div class="nav-right">
         <nav class="nav-links">
           <a href="#projects" data-i18n="nav_projects">Projects</a>
-          <a href="#about" data-i18n="nav_about">Studio</a>
-          <a href="#legal" data-i18n="nav_legal">Policies &amp; AdMob</a>
+          <a href="#focus" data-i18n="nav_focus">Focus</a>
+          <a href="#legal" data-i18n="nav_legal">Privacy &amp; Terms</a>
         </nav>
 
         <div class="controls">
@@ -547,18 +508,18 @@
       <div class="hero-content">
         <div class="badge">
           <span class="pulse-dot"></span>
-          <span data-i18n="hero_badge">Independent Mobile Game Studio</span>
+          <span data-i18n="hero_badge">Independent Software &amp; Mobile Studio</span>
         </div>
 
-        <h1 data-i18n="hero_title">Focused design. Sharp mechanics. Memorable mobile games.</h1>
+        <h1 data-i18n="hero_title">Clean architecture. Purposeful software. Engaging digital products.</h1>
 
         <p class="hero-sub" data-i18n="hero_subtitle">
-          Chakir Studio builds clean, responsive, and engaging mobile games for Android devices — blending minimalist interfaces with deep replayability.
+          Chakir Studio designs and develops modern mobile applications, interactive games, and utility tools — built with minimalist interfaces and reliable performance.
         </p>
 
         <div class="cta-group">
-          <a href="#projects" class="btn-primary" data-i18n="hero_cta_primary">Explore Projects</a>
-          <a href="#legal" class="btn-secondary" data-i18n="hero_cta_secondary">Developer &amp; Legal Info</a>
+          <a href="#projects" class="btn-primary" data-i18n="hero_cta_primary">View Projects</a>
+          <a href="#legal" class="btn-secondary" data-i18n="hero_cta_secondary">Privacy &amp; Policies</a>
         </div>
       </div>
     </section>
@@ -566,12 +527,12 @@
     <!-- Projects Section -->
     <section id="projects">
       <div class="section-header">
-        <h2 data-i18n="projects_title">Projects</h2>
-        <p data-i18n="projects_subtitle">Official releases and upcoming titles published on Google Play.</p>
+        <h2 data-i18n="projects_title">Projects &amp; Releases</h2>
+        <p data-i18n="projects_subtitle">Applications and games published or in active development on Google Play.</p>
       </div>
 
       <div class="grid-2">
-        <!-- Slot 1 -->
+        <!-- Slot 1: Published App / Game -->
         <div class="card">
           <div>
             <div class="card-top">
@@ -582,19 +543,19 @@
               </div>
               <span class="pill-live" data-i18n="status_live">Google Play</span>
             </div>
-            <h3 data-i18n="slot1_title">Your Published Game</h3>
-            <p data-i18n="slot1_desc">Replace this card with your live Google Play game title, short description, and direct store URL.</p>
+            <h3 data-i18n="slot1_title">Published Application / Game</h3>
+            <p data-i18n="slot1_desc">Add your live Google Play product title, concise summary, and direct store listing URL here.</p>
           </div>
 
           <div class="card-footer">
             <span class="mono">Android • Google Play</span>
             <a href="https://play.google.com/store/apps" target="_blank" rel="noopener noreferrer" class="store-link">
-              <span data-i18n="view_store">Store Link</span> ↗
+              <span data-i18n="view_store">Google Play</span> ↗
             </a>
           </div>
         </div>
 
-        <!-- Slot 2 -->
+        <!-- Slot 2: In Development -->
         <div class="card card-dashed">
           <div>
             <div class="card-top">
@@ -605,8 +566,8 @@
               </div>
               <span class="pill-dev" data-i18n="status_dev">In Development</span>
             </div>
-            <h3 data-i18n="slot2_title">Upcoming Title</h3>
-            <p data-i18n="slot2_desc">New mobile experiences currently in active prototyping and testing at Chakir Studio.</p>
+            <h3 data-i18n="slot2_title">Upcoming Product</h3>
+            <p data-i18n="slot2_desc">New mobile apps, productivity tools, and interactive experiences currently under development at Chakir Studio.</p>
           </div>
 
           <div class="card-footer">
@@ -616,61 +577,65 @@
       </div>
     </section>
 
-    <!-- Studio Philosophy -->
-    <section id="about">
-      <div class="about-grid">
-        <div class="section-header" style="margin-bottom: 0;">
-          <h2 data-i18n="about_title">Studio Philosophy</h2>
-          <p data-i18n="about_subtitle">How we approach game design and player experience.</p>
+    <!-- Studio Focus & Principles -->
+    <section id="focus">
+      <div class="section-header">
+        <h2 data-i18n="focus_title">What We Build</h2>
+        <p data-i18n="focus_subtitle">Core principles guiding every application and digital product we ship.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/>
+            </svg>
+          </div>
+          <h3 data-i18n="pillar1_title">Mobile Apps &amp; Tools</h3>
+          <p data-i18n="pillar1_desc">Practical, fast, and intuitive Android applications built to solve real problems without unnecessary bloat.</p>
         </div>
 
-        <div class="grid-2">
-          <div class="pillar-card">
-            <h3 data-i18n="pillar1_title">Clean &amp; Readable UI</h3>
-            <p data-i18n="pillar1_desc">Every interface is stripped of visual clutter so players can focus purely on gameplay clarity and responsive controls.</p>
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>
+            </svg>
           </div>
+          <h3 data-i18n="pillar2_title">Interactive Games</h3>
+          <p data-i18n="pillar2_desc">Crisp mechanics, readable HUDs, and smooth frame rates crafted for focused and rewarding play sessions.</p>
+        </div>
 
-          <div class="pillar-card">
-            <h3 data-i18n="pillar2_title">Performance First</h3>
-            <p data-i18n="pillar2_desc">Lightweight builds optimized for smooth frame rates, fast load times, and low battery consumption across Android devices.</p>
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
           </div>
+          <h3 data-i18n="pillar3_title">Clean UX &amp; Privacy</h3>
+          <p data-i18n="pillar3_desc">Minimalist visual hierarchy paired with transparent data practices and full platform compliance.</p>
         </div>
       </div>
     </section>
 
-    <!-- Legal & AdMob -->
+    <!-- Legal & Policies -->
     <section id="legal">
       <div class="section-header">
-        <h2 data-i18n="legal_title">Policies &amp; Developer Compliance</h2>
-        <p data-i18n="legal_subtitle">Required documentation for Google Play Store and Google AdMob verification.</p>
+        <h2 data-i18n="legal_title">Privacy &amp; Policies</h2>
+        <p data-i18n="legal_subtitle">Official privacy policy and terms of service for Chakir Studio applications.</p>
       </div>
 
       <div class="grid-2">
         <div class="card legal-card">
           <h3 data-i18n="privacy_title">Privacy Policy</h3>
-          <p data-i18n="privacy_desc">Chakir Studio respects user privacy. Our mobile applications do not collect personally identifiable information directly. Third-party services such as Google Play Services and Google AdMob may process anonymous device identifiers for analytics, leaderboards, and ad delivery in accordance with Google's Privacy Policy.</p>
-          <p data-i18n="privacy_update">Users may opt out of personalized advertising at any time through their Android device settings.</p>
+          <p data-i18n="privacy_desc">Chakir Studio respects user privacy. Our applications and games do not collect personally identifiable information directly. Third-party platform services such as Google Play Services and Google AdMob may process anonymous device identifiers for analytics, cloud saves, or ad delivery in accordance with Google's Privacy Policy.</p>
+          <p data-i18n="privacy_update">Users can manage or opt out of personalized advertising at any time via their Android device privacy settings.</p>
         </div>
 
         <div class="card legal-card">
-          <h3 data-i18n="terms_title">Terms of Use</h3>
-          <p data-i18n="terms_desc">All games, visual assets, code, and trademarks published under Chakir Studio are the intellectual property of Chakir Studio. Applications are provided "as is" for personal, non-commercial entertainment use.</p>
-          <p data-i18n="terms_contact">For support or inquiries, please reach out via the contact details listed on our official Google Play developer page.</p>
+          <h3 data-i18n="terms_title">Terms of Service</h3>
+          <p data-i18n="terms_desc">All applications, games, visual assets, source code, and trademarks published under Chakir Studio are the intellectual property of Chakir Studio. Software is provided "as is" for personal, non-commercial use.</p>
+          <p data-i18n="terms_contact">For support, bug reports, or business inquiries, please contact us through the developer contact information listed on our Google Play store page.</p>
         </div>
-      </div>
-
-      <div class="card admob-box">
-        <div>
-          <h3 style="font-size: 0.9375rem; margin-bottom: 4px;">Google AdMob <code style="color: var(--accent);">app-ads.txt</code></h3>
-          <p style="font-size: 0.8125rem; margin-bottom: 0;" data-i18n="admob_desc">Enter your AdMob Publisher ID below to generate and copy your verification line for the root directory.</p>
-        </div>
-
-        <div class="admob-form">
-          <input type="text" id="pubIdInput" class="admob-input mono" placeholder="pub-0000000000000000" />
-          <button id="copyAdsBtn" class="copy-btn" data-i18n="copy_btn">Copy app-ads.txt Line</button>
-        </div>
-
-        <div id="adsPreview" class="ads-preview mono">google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0</div>
       </div>
     </section>
   </main>
@@ -679,12 +644,12 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color: var(--text);">Chakir Studio</strong> • <span data-i18n="footer_rights">All rights reserved.</span>
+        <strong style="color: var(--text);">Chakir Studio</strong> • <span data-i18n="footer_rights">Independent Software &amp; Mobile Development.</span>
       </div>
       <div class="footer-links">
         <a href="#projects" data-i18n="nav_projects">Projects</a>
-        <a href="#legal" data-i18n="privacy_title">Privacy Policy</a>
-        <a href="app-ads.txt" class="mono">app-ads.txt</a>
+        <a href="#focus" data-i18n="nav_focus">Focus</a>
+        <a href="#legal" data-i18n="nav_legal">Privacy &amp; Terms</a>
       </div>
     </div>
   </footer>
@@ -699,77 +664,75 @@
     const translations = {
       en: {
         nav_projects: "Projects",
-        nav_about: "Studio",
-        nav_legal: "Policies & AdMob",
-        hero_badge: "Independent Mobile Game Studio",
-        hero_title: "Focused design. Sharp mechanics. Memorable mobile games.",
-        hero_subtitle: "Chakir Studio builds clean, responsive, and engaging mobile games for Android devices — blending minimalist interfaces with deep replayability.",
-        hero_cta_primary: "Explore Projects",
-        hero_cta_secondary: "Developer & Legal Info",
-        projects_title: "Projects",
-        projects_subtitle: "Official releases and upcoming titles published on Google Play.",
+        nav_focus: "Focus",
+        nav_legal: "Privacy & Terms",
+        hero_badge: "Independent Software & Mobile Studio",
+        hero_title: "Clean architecture. Purposeful software. Engaging digital products.",
+        hero_subtitle: "Chakir Studio designs and develops modern mobile applications, interactive games, and utility tools — built with minimalist interfaces and reliable performance.",
+        hero_cta_primary: "View Projects",
+        hero_cta_secondary: "Privacy & Policies",
+        projects_title: "Projects & Releases",
+        projects_subtitle: "Applications and games published or in active development on Google Play.",
         status_live: "Google Play",
-        slot1_title: "Your Published Game",
-        slot1_desc: "Replace this card with your live Google Play game title, short description, and direct store URL.",
-        view_store: "Store Link",
+        slot1_title: "Published Application / Game",
+        slot1_desc: "Add your live Google Play product title, concise summary, and direct store listing URL here.",
+        view_store: "Google Play",
         status_dev: "In Development",
-        slot2_title: "Upcoming Title",
-        slot2_desc: "New mobile experiences currently in active prototyping and testing at Chakir Studio.",
-        about_title: "Studio Philosophy",
-        about_subtitle: "How we approach game design and player experience.",
-        pillar1_title: "Clean & Readable UI",
-        pillar1_desc: "Every interface is stripped of visual clutter so players can focus purely on gameplay clarity and responsive controls.",
-        pillar2_title: "Performance First",
-        pillar2_desc: "Lightweight builds optimized for smooth frame rates, fast load times, and low battery consumption across Android devices.",
-        legal_title: "Policies & Developer Compliance",
-        legal_subtitle: "Required documentation for Google Play Store and Google AdMob verification.",
+        slot2_title: "Upcoming Product",
+        slot2_desc: "New mobile apps, productivity tools, and interactive experiences currently under development at Chakir Studio.",
+        focus_title: "What We Build",
+        focus_subtitle: "Core principles guiding every application and digital product we ship.",
+        pillar1_title: "Mobile Apps & Tools",
+        pillar1_desc: "Practical, fast, and intuitive Android applications built to solve real problems without unnecessary bloat.",
+        pillar2_title: "Interactive Games",
+        pillar2_desc: "Crisp mechanics, readable HUDs, and smooth frame rates crafted for focused and rewarding play sessions.",
+        pillar3_title: "Clean UX & Privacy",
+        pillar3_desc: "Minimalist visual hierarchy paired with transparent data practices and full platform compliance.",
+        legal_title: "Privacy & Policies",
+        legal_subtitle: "Official privacy policy and terms of service for Chakir Studio applications.",
         privacy_title: "Privacy Policy",
-        privacy_desc: "Chakir Studio respects user privacy. Our mobile applications do not collect personally identifiable information directly. Third-party services such as Google Play Services and Google AdMob may process anonymous device identifiers for analytics, leaderboards, and ad delivery in accordance with Google's Privacy Policy.",
-        privacy_update: "Users may opt out of personalized advertising at any time through their Android device settings.",
-        terms_title: "Terms of Use",
-        terms_desc: "All games, visual assets, code, and trademarks published under Chakir Studio are the intellectual property of Chakir Studio. Applications are provided \"as is\" for personal, non-commercial entertainment use.",
-        terms_contact: "For support or inquiries, please reach out via the contact details listed on our official Google Play developer page.",
-        admob_desc: "Enter your AdMob Publisher ID below to generate and copy your verification line for the root directory.",
-        copy_btn: "Copy app-ads.txt Line",
-        copied: "Copied!",
-        footer_rights: "All rights reserved."
+        privacy_desc: "Chakir Studio respects user privacy. Our applications and games do not collect personally identifiable information directly. Third-party platform services such as Google Play Services and Google AdMob may process anonymous device identifiers for analytics, cloud saves, or ad delivery in accordance with Google's Privacy Policy.",
+        privacy_update: "Users can manage or opt out of personalized advertising at any time via their Android device privacy settings.",
+        terms_title: "Terms of Service",
+        terms_desc: "All applications, games, visual assets, source code, and trademarks published under Chakir Studio are the intellectual property of Chakir Studio. Software is provided "as is" for personal, non-commercial use.",
+        terms_contact: "For support, bug reports, or business inquiries, please contact us through the developer contact information listed on our Google Play store page.",
+        footer_rights: "Independent Software & Mobile Development."
       },
       tr: {
         nav_projects: "Projeler",
-        nav_about: "Stüdyo",
-        nav_legal: "Politikalar & AdMob",
-        hero_badge: "Bağımsız Mobil Oyun Stüdyosu",
-        hero_title: "Odaklı tasarım. Keskin mekanikler. Akılda kalıcı mobil oyunlar.",
-        hero_subtitle: "Chakir Studio, minimalist arayüzleri yüksek tekrar oynanabilirlikle birleştirerek Android cihazlar için sade, akıcı ve sürükleyici mobil oyunlar geliştirir.",
+        nav_focus: "Odak Alanları",
+        nav_legal: "Gizlilik & Koşullar",
+        hero_badge: "Bağımsız Yazılım & Mobil Geliştirme Stüdyosu",
+        hero_title: "Temiz mimari. Amaca yönelik yazılım. Nitelikli dijital ürünler.",
+        hero_subtitle: "Chakir Studio; minimalist arayüzler ve yüksek performans odaklı modern mobil uygulamalar, araçlar ve etkileşimli oyunlar geliştirir.",
         hero_cta_primary: "Projeleri İncele",
-        hero_cta_secondary: "Geliştirici & Yasal Bilgiler",
-        projects_title: "Projeler",
-        projects_subtitle: "Google Play üzerinde yayınlanan resmi oyunlarımız ve geliştirme aşamasındaki projeler.",
+        hero_cta_secondary: "Gizlilik & Politikalar",
+        projects_title: "Projeler & Yayınlar",
+        projects_subtitle: "Google Play üzerinde yayınlanan veya geliştirme aşamasındaki uygulama ve oyunlarımız.",
         status_live: "Google Play",
-        slot1_title: "Yayındaki Oyununuz",
-        slot1_desc: "Bu kartı Google Play'deki yayında olan oyununuzun adı, kısa açıklaması ve mağaza bağlantısı ile güncelleyebilirsiniz.",
-        view_store: "Mağaza Bağlantısı",
+        slot1_title: "Yayındaki Uygulama / Oyun",
+        slot1_desc: "Google Play'de yayında olan uygulamanızın veya oyununuzun adını, kısa açıklamasını ve mağaza bağlantısını buraya ekleyebilirsiniz.",
+        view_store: "Google Play",
         status_dev: "Geliştiriliyor",
-        slot2_title: "Yakında Gelecek Proje",
-        slot2_desc: "Chakir Studio bünyesinde prototipleme ve test süreci devam eden yeni mobil oyun projeleri.",
-        about_title: "Stüdyo Yaklaşımı",
-        about_subtitle: "Oyun tasarımına ve oyuncu deneyimine bakış açımız.",
-        pillar1_title: "Sade ve Okunabilir Arayüz",
-        pillar1_desc: "Oyuncuların yalnızca oynanışa ve akıcı kontrollere odaklanabilmesi için tüm ekranlar görsel karmaşadan arındırılır.",
-        pillar2_title: "Önce Performans",
-        pillar2_desc: "Android cihazlarda yüksek kare hızı, hızlı açılış süreleri ve düşük pil tüketimi için optimize edilmiş hafif yapılar.",
-        legal_title: "Politikalar ve Geliştirici Uyumluluğu",
-        legal_subtitle: "Google Play Store ve Google AdMob doğrulaması için gerekli yasal metinler.",
+        slot2_title: "Yakında Gelecek Ürün",
+        slot2_desc: "Chakir Studio bünyesinde geliştirme ve test süreci devam eden yeni mobil uygulamalar, araçlar ve projeler.",
+        focus_title: "Neler Geliştiriyoruz?",
+        focus_subtitle: "Yayınladığımız her uygulama ve dijital ürüne yön veren temel ilkeler.",
+        pillar1_title: "Mobil Uygulamalar & Araçlar",
+        pillar1_desc: "Gereksiz karmaşadan uzak, gerçek ihtiyaçlara çözüm sunan hızlı ve sezgisel Android uygulamaları.",
+        pillar2_title: "Etkileşimli Oyunlar",
+        pillar2_desc: "Okunabilir arayüzler, akıcı kare hızları ve keyifli mekaniklerle tasarlanmış mobil oyun deneyimleri.",
+        pillar3_title: "Sade Deneyim & Gizlilik",
+        pillar3_desc: "Minimalist görsel hiyerarşi, şeffaf veri politikaları ve mağaza standartlarıyla tam uyumluluk.",
+        legal_title: "Gizlilik ve Kullanım Koşulları",
+        legal_subtitle: "Chakir Studio uygulamaları ve oyunları için resmi gizlilik politikası ve kullanım şartları.",
         privacy_title: "Gizlilik Politikası",
-        privacy_desc: "Chakir Studio kullanıcı gizliliğine saygı duyar. Mobil uygulamalarımız doğrudan kişisel olarak tanımlanabilir verileri toplamaz. Google Play Hizmetleri ve Google AdMob gibi üçüncü taraf servisler; analiz, liderlik tabloları ve reklam sunumu amacıyla Google Gizlilik Politikası uyarınca anonim cihaz tanımlayıcılarını işleyebilir.",
-        privacy_update: "Kullanıcılar diledikleri zaman Android cihaz ayarlarından kişiselleştirilmiş reklamları devre dışı bırakabilir.",
+        privacy_desc: "Chakir Studio kullanıcı gizliliğine saygı duyar. Uygulamalarımız ve oyunlarımız doğrudan kişisel olarak tanımlanabilir verileri toplamaz. Google Play Hizmetleri ve Google AdMob gibi üçüncü taraf platform servisleri; analiz, bulut kayıt veya reklam sunumu amacıyla Google Gizlilik Politikası uyarınca anonim cihaz tanımlayıcılarını işleyebilir.",
+        privacy_update: "Kullanıcılar diledikleri zaman Android cihaz gizlilik ayarlarından kişiselleştirilmiş reklam tercihlerini yönetebilir veya devre dışı bırakabilir.",
         terms_title: "Kullanım Koşulları",
-        terms_desc: "Chakir Studio altında yayınlanan tüm oyunlar, görsel varlıklar, kodlar ve ticari markalar Chakir Studio'nun fikri mülkiyetindedir. Uygulamalar kişisel ve ticari olmayan eğlence amaçlı kullanım için \"olduğu gibi\" sunulmaktadır.",
-        terms_contact: "Destek ve iş birliği talepleri için resmi Google Play geliştirici sayfamızda yer alan iletişim kanallarından bize ulaşabilirsiniz.",
-        admob_desc: "Kök dizine ekleyeceğiniz doğrulama satırını oluşturmak ve kopyalamak için AdMob Yayıncı Kimliğinizi (Publisher ID) girin.",
-        copy_btn: "app-ads.txt Satırını Kopyala",
-        copied: "Kopyalandı!",
-        footer_rights: "Tüm hakları saklıdır."
+        terms_desc: "Chakir Studio altında yayınlanan tüm uygulamalar, oyunlar, görsel varlıklar, kaynak kodlar ve ticari markalar Chakir Studio'nun fikri mülkiyetindedir. Yazılımlar kişisel ve ticari olmayan kullanım için "olduğu gibi" sunulmaktadır.",
+        terms_contact: "Destek, hata bildirimi veya iş birliği talepleri için Google Play geliştirici sayfamızda yer alan iletişim bilgilerinden bize ulaşabilirsiniz.",
+        footer_rights: "Bağımsız Yazılım & Mobil Geliştirme."
       }
     };
 
@@ -786,25 +749,6 @@
         if (translations[currentLang][key]) {
           el.textContent = translations[currentLang][key];
         }
-      });
-    });
-
-    const pubIdInput = document.getElementById('pubIdInput');
-    const adsPreview = document.getElementById('adsPreview');
-    const copyAdsBtn = document.getElementById('copyAdsBtn');
-
-    pubIdInput.addEventListener('input', (e) => {
-      const val = e.target.value.trim() || 'pub-0000000000000000';
-      adsPreview.textContent = `google.com, ${val}, DIRECT, f08c47fec0942fa0`;
-    });
-
-    copyAdsBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(adsPreview.textContent).then(() => {
-        const originalText = translations[currentLang].copy_btn;
-        copyAdsBtn.textContent = translations[currentLang].copied;
-        setTimeout(() => {
-          copyAdsBtn.textContent = originalText;
-        }, 2000);
       });
     });
   </script>
