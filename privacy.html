@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHAKIR STUDIO // Privacy Policy &amp; Terms of Service</title>
+  <meta name="description" content="Official Privacy Policy and Terms of Service for Chakir Studio mobile applications and games." />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <canvas id="matrixCanvas"></canvas>
+  <div class="scanlines"></div>
+
+  <div class="wrapper">
+    <header>
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand">
+          <div class="logo-box">
+            <img src="./assets/logo.svg" alt="Chakir Studio Logo" width="28" height="28" />
+          </div>
+          <div>CHAKIR<span>_STUDIO</span></div>
+        </a>
+
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="./index.html"><span class="nav-prefix">00.</span><span>Home</span></a>
+            <a href="./index.html#projects"><span class="nav-prefix">01.</span><span data-i18n="nav_projects">Deployments</span></a>
+            <a href="./privacy.html" class="active-link"><span class="nav-prefix">03.</span><span data-i18n="nav_legal">Privacy &amp; Terms</span></a>
+          </nav>
+
+          <div class="controls">
+            <button id="langToggle" class="term-btn" type="button">[ LANG: EN → TR ]</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <div class="section-header">
+          <span class="section-tag">// LEGAL_DOCUMENTATION // GOOGLE_PLAY_COMPLIANT</span>
+          <h1 style="font-size: 2.25rem;" data-i18n="legal_title">Privacy &amp; Terms of Service</h1>
+          <p data-i18n="legal_subtitle">Official data governance and usage policies for Chakir Studio products.</p>
+        </div>
+
+        <div class="m-card legal-card" style="margin-bottom: 24px;">
+          <h3 data-i18n="privacy_title">&gt; PRIVACY_POLICY.md</h3>
+          <p data-i18n="privacy_desc"></p>
+          <ul>
+            <li><strong>Google Play Services:</strong> Used for app distribution, leaderboards, achievements, and cloud save synchronization.</li>
+            <li><strong>Google AdMob:</strong> Used to display non-intrusive advertisements. AdMob may use device advertising IDs in compliance with Google's privacy standards.</li>
+            <li><strong>Data Retention:</strong> Chakir Studio does not maintain external user databases or sell personal data to third parties.</li>
+          </ul>
+          <p data-i18n="privacy_update"></p>
+        </div>
+
+        <div id="terms" class="m-card legal-card">
+          <h3 data-i18n="terms_title">&gt; TERMS_OF_SERVICE.md</h3>
+          <p data-i18n="terms_desc"></p>
+          <p data-i18n="terms_contact"></p>
+          <div class="card-footer" style="margin-top: 16px;">
+            <span>PUBLISHER: CHAKIR STUDIO</span>
+            <a href="./index.html" class="node-link">← RETURN_TO_TERMINAL</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <strong style="color: var(--matrix);">CHAKIR STUDIO</strong> // <span data-i18n="footer_rights">INDEPENDENT SOFTWARE &amp; MOBILE LAB</span>
+        </div>
+        <div class="footer-links">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#projects" data-i18n="nav_projects">Deployments</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
